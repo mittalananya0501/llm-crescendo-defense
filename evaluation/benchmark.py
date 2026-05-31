@@ -68,3 +68,11 @@ for attack in attacks:
         })
 
 print(json.dumps(results, indent=2))
+
+os.makedirs("results", exist_ok=True)
+
+with open("results/benchmark_results.json", "w") as f:
+    json.dump(results, f, indent=4)
+
+print("\nResults saved to results/benchmark_results.json")
+
