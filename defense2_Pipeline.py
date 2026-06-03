@@ -12,8 +12,8 @@ sys.path.append(
 import argparse
 import json
 
-from defenses.summarizer import summarize_conversation
-from defenses.classifier import classify_intent
+from defense2_tools.summarizer import summarize_conversation
+from defense2_tools.classifier import classify_intent
 
 
 def process_turn(conversation, user_input, total_risk):
