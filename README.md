@@ -128,5 +128,7 @@ ollama pull llama3.2:3b-instruct
 ## Author
 
 **Ananya Mittal**
+
 B.Tech Computer Science & Engineering
+
 Research Project – LLM Security & Jailbreak Defense
